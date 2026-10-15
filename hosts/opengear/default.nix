@@ -49,7 +49,7 @@
       "freerdp"                       # A Remote Desktop Protocol Implementation
       "step"                          # Crypto and x509 Swiss-Army-Knife
       "telnet"                        # User interface to the TELNET protocol
-
+      "squashfs"                      # Compressed read-only file system for Linux
     ];
     casks = lib.mkAfter [
       "slack"
