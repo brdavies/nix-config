@@ -58,7 +58,6 @@ with lib;
       # -------------
 
       "mosquitto"                     # Message broker implementing the MQTT protocol
-      "mitmproxy"                     # Intercept, modify, replay, save HTTP/S traffic
       "openvpn"                       # SSL/TLS VPN implementing OSI layer 2 or 3 secure network extension
 
       # -------------
