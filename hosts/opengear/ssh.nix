@@ -8,6 +8,13 @@
   programs.ssh = {
     settings = {
 
+      # Bitbucket SSH hostname was renamed to ssh.bitbucket.org on 2026-11-12.
+      # This can be removed once all repositories have been switched over.
+      "bitbucket.org" = {
+        HostName = "ssh.bitbucket.org";
+        User = "git";
+      };
+
       # ------------------------------------------------------------------
       # DeskLAN Devices
       # ------------------------------------------------------------------
