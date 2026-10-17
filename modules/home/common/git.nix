@@ -10,6 +10,7 @@
       ".claude"
       "__pycache__"
       ".projectile"
+      ".dir-locals.el"
     ];
 
     settings = {
