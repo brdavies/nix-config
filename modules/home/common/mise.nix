@@ -27,6 +27,10 @@
         # Should mise keep downloaded files after installation
         always_keep_download = false;
 
+        # Project locked mode must not require lock entries for the rolling
+        # global tools below. Keep project and system tools subject to it.
+        locked_scopes = [ "project" "system" ];
+
         trusted_config_paths = [ "~/src" ];
         env_file = ".env";
         python.uv_venv_auto = true;
