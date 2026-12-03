@@ -70,8 +70,6 @@ with lib;
       # Programming Languages
       # ---------------------
 
-      "rust"                          # Safe, concurrent, practical language
-      "rust-analyzer"                 # LSP for Rust
       "wakeonlan"
       # "docker-compose"
       # "docker-buildx"

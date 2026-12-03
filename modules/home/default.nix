@@ -134,6 +134,8 @@
         # nodejs               # Open-source, cross-platform JavaScript runtime environment
         # perl                 # Highly capable, feature-rich programming language
         # python               # Interpreted, interactive, object-oriented shitty programming language
+        rustup                 # Rust toolchain and target manager
+        zig                    # Compiler and cross-linking tools
 
         # -----------
         # Development
@@ -144,6 +146,7 @@
         #coreutils          # GNU File, Shell, and Text utilities
         # direnv             # Load/unload environment variables based on $PWD
         bear               # Generate compile_commands.json by intercepting build commands
+        cargo-zigbuild     # Cross-compile Rust projects using Zig as the linker
         d2                 # Diagram scripting language that turns text to diagrams. It stands for Declarative Diagramming.
         difftastic         #
         git                # Distributed revision control system
