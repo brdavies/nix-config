@@ -46,10 +46,14 @@
   homebrew = {
     taps = lib.mkAfter [
       "atlassian/homebrew-acli"
+      "messense/macos-cross-toolchains"
       "opengear/tap"
     ];
     brews = lib.mkAfter [
       "atlassian/homebrew-acli/acli"  # Atlassian CLI.
+      "messense/macos-cross-toolchains/aarch64-unknown-linux-gnu"   # Linux AArch64 cross compiler
+      "messense/macos-cross-toolchains/arm-unknown-linux-gnueabihf" # Linux ARM hard-float cross compiler
+      "messense/macos-cross-toolchains/x86_64-unknown-linux-gnu"    # Linux x86_64 cross compiler
       "freerdp"                       # A Remote Desktop Protocol Implementation
       "step"                          # Crypto and x509 Swiss-Army-Knife
       "telnet"                        # User interface to the TELNET protocol
