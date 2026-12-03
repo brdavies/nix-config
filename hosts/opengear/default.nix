@@ -15,6 +15,10 @@
   # Aliases common across all shells.
   home.shellAliases = {
 
+    # Mount/unmount the Opengear releases share.
+    "releases.mount" = ''sudo mount -t nfs -o resvport,locallocks alexandria.bne.opengear.com:/srv/releases "$HOME/releases"'';
+    "releases.umount" = ''sudo umount "$HOME/releases"'';
+
     # Global Protect, everyone's friend. Easily enable/disable it.
     "gp.disable" = "launchctl unload /Library/LaunchAgents/com.paloaltonetworks.gp.pangp*";
     "gp.enable" = "launchctl load /Library/LaunchAgents/com.paloaltonetworks.gp.pangp*";
