@@ -59,6 +59,7 @@
       "step"                          # Crypto and x509 Swiss-Army-Knife
       "telnet"                        # User interface to the TELNET protocol
       "squashfs"                      # Compressed read-only file system for Linux
+      "protobuf"                      # Protocol buffers (Google's data interchange format)
     ];
     casks = lib.mkAfter [
       "slack"
